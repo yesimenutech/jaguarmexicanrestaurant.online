@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaguar Mexican Restaurant | Authentic Mexican Cuisine</title>
+    <meta name="description" content="Experience the rich, bold flavors of authentic Mexican cuisine at Jaguar Mexican Restaurant. Enjoy fresh ingredients, premium traditional dishes, and a modern dining experience.">
+    <meta name="keywords" content="Jaguar Mexican Restaurant, Mexican Food Renton, Authentic Mexican Cuisine, Tacos, Enchiladas, Mexican Restaurant Near Me">
+    <link rel="canonical" href="https://jaguarmexicanrestaurant.online">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jaguarmexicanrestaurant.online">
+    <meta property="og:title" content="Jaguar Mexican Restaurant | Authentic Mexican Cuisine">
+    <meta property="og:description" content="Experience the rich, bold flavors of authentic Mexican cuisine at Jaguar Mexican Restaurant.">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1783190814/JaguarMexRestLOGO_a7hlvn.png">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jaguarmexicanrestaurant.online">
+    <meta property="twitter:title" content="Jaguar Mexican Restaurant | Authentic Mexican Cuisine">
+    <meta property="twitter:description" content="Experience the rich, bold flavors of authentic Mexican cuisine at Jaguar Mexican Restaurant.">
+    <meta property="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1783190814/JaguarMexRestLOGO_a7hlvn.png">
+
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1783190814/JaguarMexRestLOGO_a7hlvn.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Reset and Base Styles */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #E06A28; /* Premium Vibrant Jaguar Orange */
+            --color-primary-hover: #C25316;
+            --color-primary-light: #FFF2EB;
+            --color-dark: #161210; /* Rich Luxury Charcoal Black */
+            --color-dark-muted: #2C2420;
+            --color-white: #ffffff;
+            --color-background: #FDFBF7; /* Soft Premium Warm Cream */
+            --color-footer: #110D0B;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Outfit', Arial, sans-serif;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow-sm: 0 4px 10px rgba(22, 18, 16, 0.03);
+            --shadow-md: 0 12px 30px rgba(22, 18, 16, 0.06);
+            --shadow-lg: 0 20px 50px rgba(22, 18, 16, 0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--color-dark-muted);
+            background-color: var(--color-background);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* Luxury Subtle Jaguar Geometric Pattern background */
+        .jaguar-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 16c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 4c-4.42 0-8 3.58-8 8s3.58 8 8 8 8-3.58 8-8-3.58-8-8-8zm-18 8c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm36 0c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3z' fill='%23e06a28' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(253, 251, 247, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 1000;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(224, 106, 40, 0.08);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--color-dark);
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-link {
+            font-size: 15px;
+            font-weight: 500;
+            text-transform: capitalize;
+            color: var(--color-dark-muted);
+            letter-spacing: 0.3px;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-primary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--color-primary);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link.active {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 1001;
+        }
+
+        .toggler-icon {
+            width: 24px;
+            height: 2px;
+            background-color: var(--color-dark);
+            transition: var(--transition);
+            transform-origin: center;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 90vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(17, 13, 11, 0.72) 0%, rgba(17, 13, 11, 0.55) 60%, rgba(17, 13, 11, 0.88) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: var(--color-white);
+            padding: 0 20px;
+            max-width: 850px;
+        }
+
+        .hero-subtitle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-family: var(--font-sans);
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--color-primary);
+            margin-bottom: 25px;
+        }
+
+        .line-decoration {
+            width: 30px;
+            height: 1px;
+            background-color: var(--color-primary);
+        }
+
+        .hero-logo-container {
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-logo {
+            max-height: 150px;
+            width: auto;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0 10px 25px rgba(0,0,0,0.4));
+            transition: var(--transition);
+        }
+
+        .hero-logo:hover {
+            transform: scale(1.03);
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            color: var(--color-white);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            margin-top: 35px;
+        }
+
+        .hero-address {
+            font-size: 16px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.85);
+            margin-top: 20px;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 8px 20px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 40px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 50px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-filled {
+            background: var(--color-primary);
+            color: var(--color-white);
+            box-shadow: 0 6px 20px rgba(224, 106, 40, 0.3);
+        }
+
+        .btn-filled:hover {
+            background: var(--color-primary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(224, 106, 40, 0.4);
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--color-dark);
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .section-title.centered {
+            text-align: center;
+        }
+
+        .section-subtitle-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 35px;
+        }
+
+        .section-subtitle-container.centered {
+            justify-content: center;
+        }
+
+        .line-small {
+            width: 40px;
+            height: 2px;
+            background-color: var(--color-primary);
+        }
+
+        .section-subtitle {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--color-primary);
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 120px 0;
+            background-color: var(--color-background);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--color-text-dark-muted);
+            margin-bottom: 22px;
+            font-size: 16.5px;
+            line-height: 1.85;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            position: relative;
+        }
+
+        .about-image-wrapper {
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .about-image-wrapper:nth-child(2) {
+            transform: translateY(30px);
+        }
+
+        .about-image {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .about-image-wrapper:hover .about-image {
+            transform: scale(1.06);
+        }
+
+        .about-image-wrapper:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 120px 0;
+            background-color: #FAF6F0;
+            position: relative;
+        }
+
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .gallery-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(22, 18, 16, 0) 40%, rgba(22, 18, 16, 0.8) 100%);
+            opacity: 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: flex-end;
+            padding: 30px;
+        }
+
+        .gallery-card:hover .gallery-img {
+            transform: scale(1.08);
+        }
+
+        .gallery-card:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Info Section */
+        .info-section {
+            padding: 120px 0;
+            background-color: var(--color-background);
+        }
+
+        .info-box {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--color-white);
+            padding: 60px 50px;
+            box-shadow: var(--shadow-md);
+            border-radius: 24px;
+            border: 1px solid rgba(224, 106, 40, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .info-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--color-primary);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .info-item {
+            text-align: center;
+            padding: 20px;
+            transition: var(--transition);
+            border-radius: 16px;
+        }
+
+        .info-item:hover {
+            background: var(--color-primary-light);
+            transform: translateY(-5px);
+        }
+
+        .info-icon-box {
+            width: 60px;
+            height: 60px;
+            background: var(--color-primary-light);
+            color: var(--color-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            transition: var(--transition);
+        }
+
+        .info-item:hover .info-icon-box {
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .info-item h4 {
+            font-family: var(--font-serif);
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--color-dark);
+            margin-bottom: 12px;
+        }
+
+        .info-item p {
+            color: var(--color-dark-muted);
+            font-size: 15.5px;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--color-footer);
+            padding: 80px 0 40px 0;
+            color: #A59E9A;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 50px;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--color-white);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .footer-col p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .social-link {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--color-white);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .social-link:hover {
+            background: var(--color-primary);
+            color: var(--color-white);
+            transform: translateY(-4px);
+            box-shadow: 0 5px 15px rgba(224, 106, 40, 0.3);
+        }
+
+        /* Responsive Design Rules */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 52px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .about-images {
+                max-width: 600px;
+                margin: 0 auto;
+                width: 100%;
+            }
+
+            #gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .info-box {
+                padding: 40px 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 15px 0;
+            }
+
+            .navbar-toggler {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background-color: var(--color-white);
+                padding: 30px 25px;
+                gap: 20px;
+                box-shadow: var(--shadow-lg);
+                border-top: 1px solid rgba(224, 106, 40, 0.05);
+                transform: translateY(-20px);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .hero-title {
+                font-size: 40px;
+            }
+
+            .hero-subtitle {
+                font-size: 12px;
+                letter-spacing: 3px;
+            }
+
+            #gallery-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            #social-icons {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 34px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 280px;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image-wrapper:nth-child(2) {
+                transform: translateY(0);
+            }
+
+            .about-image {
+                height: 280px;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--color-background);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-primary);
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-primary-hover);
+        }
+    </style>
+    <script>
+        /* Embedded Translation & Content Sync State Model */
+        window.MENU_TECH_STATE = {
+            "lang": "en",
+            "showReservations": false,
+            "showAbout": true,
+            "showPromo": false,
+            "showGallery": true,
+            "showCatering": false,
+            "showInfo": true,
+            "showDelivery": false,
+            "cuid": "00000",
+            "ruid": "0000",
+            "title": "Jaguar Mexican Restaurant",
+            "logoImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783190814/JaguarMexRestLOGO_a7hlvn.png",
+            "heroAddress": "306 Williams Ave S, Renton, WA 98057, United States",
+            "heroImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191644/4a6fa2b1-79c7-4de0-bcfc-eb2829246d26_pb2zwe.jpg",
+            "aboutImg1": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191593/IMG-20260701-WA0043_kmzdql.jpg",
+            "aboutImg2": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191594/IMG-20260701-WA0024_mrx0ub.jpg",
+            "gallery": [
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191605/IMG-20260701-WA0044_ppatj4.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191606/IMG-20260701-WA0043_qxazsl.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191607/IMG-20260701-WA0040_yvq6et.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191607/IMG-20260701-WA0039_s2fu5t.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191609/IMG-20260701-WA0036_eqhrj2.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191610/IMG-20260701-WA0034_p33agw.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191612/IMG-20260701-WA0033_fnniss.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191613/IMG-20260701-WA0030_lyjr0o.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191614/IMG-20260701-WA0029_sqpdv3.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191614/IMG-20260701-WA0027_favqew.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191615/IMG-20260701-WA0024_fsc7hd.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191616/IMG-20260701-WA0023_y1ohxi.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191617/IMG-20260701-WA0020_xirrwv.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191618/IMG-20260701-WA0019_nuzzye.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1783191618/IMG-20260701-WA0004_fip3eh.jpg"
+            ],
+            "contact": {
+                "phone": "425-255-3043",
+                "address": "306 Williams Ave S, Renton, WA 98057, United States",
+                "hours": "Mon: Closed\nTue–Fri: 10:00 AM – 9:00 PM\nSat: 9:00 AM – 4:00 PM\nSun: 9:00 AM – 9:00 PM"
+            },
+            "socials": [
+                {"platform": "instagram", "url": "https://www.instagram.com/_jaguarmexicanrestaurant/"},
+                {"platform": "facebook", "url": "https://www.facebook.com/jaguarrestaurantrenton?locale=es_LA"},
+                {"platform": "twitter", "url": "https://www.tiktok.com/@jaguarmexicanrestaurant"}
+            ],
+            "paragraphs": {
+                "about": "At Jaguar Mexican Restaurant, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.\n\nOur mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust"
+            },
+            "titles": {
+                "about-title": "We are Jaguar Mexican Restaurant",
+                "about-subtitle": "About Us",
+                "gallery-title": "Delicious Mexican Food",
+                "gallery-subtitle": "Love At First Bite",
+                "info-title": "Information",
+                "info-subtitle": "Visit Us"
+            },
+            "info": {
+                "hours": "Mon: Closed\nTue–Fri: 10:00 AM – 9:00 PM\nSat: 9:00 AM – 4:00 PM\nSun: 9:00 AM – 9:00 PM",
+                "phone": "425-255-3043",
+                "address": "306 Williams Ave S, Renton, WA 98057, United States"
+            }
+        };
+    </script>
+</head>
+<body class="jaguar-pattern">
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">Jaguar Mexican Restaurant</a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" id="nav-home" data-es="Inicio" data-en="Home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery-section" class="nav-link" id="nav-gallery" data-es="Galería" data-en="Gallery">Gallery</a>
+                </li>
+                <li class="nav-item" style="display: flex; align-items: center; gap: 8px; margin-left: 10px; border-left: 1px solid rgba(224,106,40,0.15); padding-left: 20px;">
+                    <span id="lang-es" style="cursor: pointer; font-weight: 400; color: #999; font-size: 13px; transition: var(--transition);">ES</span>
+                    <span style="color: rgba(224,106,40,0.2);">|</span>
+                    <span id="lang-en" style="cursor: pointer; font-weight: 700; color: var(--color-primary); font-size: 13px; transition: var(--transition);">EN</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1783190814/JaguarMexRestLOGO_a7hlvn.png" id="hero-logo" alt="Jaguar Mexican Restaurant Logo" class="hero-logo" width="150" height="150">
+            </div>
+            <h2 class="hero-subtitle">
+                <span class="line-decoration"></span>
+                <span id="hero-sub-text" data-es="Sabor Auténtico Mexicano" data-en="Authentic Mexican Flavor">Authentic Mexican Flavor</span>
+                <span class="line-decoration"></span>
+            </h2>
+            <h1 class="hero-title" id="hero-main-title" data-es="Pasión por la Gastronomía Tradicional" data-en="Passion for Traditional Gastronomy">Passion for Traditional Gastronomy</h1>
+            
+            <div class="hero-buttons">
+                <a href="https://jaguarmexicanrestaurant.onlineordering.io/en/menu" class="btn btn-filled" id="custom-order-btn" data-es="Pedir en Línea" data-en="Order Online">Order Online</a>
+                
+                <div style="display:none;">
+                    <menutech-orders id="hero-orders" cuid="00000" ruid="0000" background="#E06A28" color="#ffffff" data-glf-cuid="00000" data-glf-ruid="0000"></menutech-orders>
+                    <div id="hero-reservations-wrapper">
+                        <menutech-reservations id="hero-reservations" cuid="00000" ruid="0000" background="#161210" color="#ffffff" data-glf-cuid="00000" data-glf-ruid="0000" data-glf-reservation="true"></menutech-reservations>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="hero-address" id="hero-address">
+                <svg style="width:18px;height:18px;fill:currentColor;vertical-align:middle;margin-right:5px;" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                306 Williams Ave S, Renton, WA 98057, United States
+            </p>
+        </div>
+    </header>
+
+    <section class="about-section" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-subtitle-container">
+                        <span class="line-small"></span>
+                        <span class="section-subtitle" id="about-subtitle" data-es="Sobre Nosotros" data-en="About Us">About Us</span>
+                    </span>
+                    <h2 class="section-title" id="about-title" data-es="Somos Jaguar Mexican Restaurant" data-en="We are Jaguar Mexican Restaurant">We are Jaguar Mexican Restaurant</h2>
+                    <p id="about-p1">At Jaguar Mexican Restaurant, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.</p>
+                    <p id="about-p2">The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.</p>
+                    <p id="about-p3">Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust.</p>
+                </div>
+                <div class="about-images">
+                    <div class="about-image-wrapper">
+                        <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1777151404/yiebnrm6l10wizbcdbp2.jpg" alt="Mexican Specialties" class="about-image" loading="lazy" width="400" height="380">
+                    </div>
+                    <div class="about-image-wrapper">
+                        <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1777151404/yiebnrm6l10wizbcdbp2.jpg" alt="Premium Dining Experience" class="about-image" loading="lazy" width="400" height="380">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery-section">
+        <div class="container">
+            <h2 class="section-title centered" id="gallery-title" data-es="Deliciosa Comida Mexicana" data-en="Delicious Mexican Food">Delicious Mexican Food</h2>
+            <span class="section-subtitle-container centered">
+                <span class="line-small"></span>
+                <span class="section-subtitle" id="gallery-subtitle" data-es="Amor al Primer Bocado" data-en="Love At First Bite">Love At First Bite</span>
+            </span>
+            
+            <div id="gallery-container">
+                </div>
+        </div>
+    </section>
+
+    <section class="info-section" id="info-section">
+        <div class="container">
+            <div class="info-box">
+                <h2 class="section-title centered" id="info-title" data-es="Información" data-en="Information">Information</h2>
+                <span class="section-subtitle-container centered">
+                    <span class="line-small"></span>
+                    <span class="section-subtitle" id="info-subtitle" data-es="Visítanos" data-en="Visit Us">Visit Us</span>
+                </span>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon-box">
+                            <svg style="width:26px;height:26px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+                        </div>
+                        <h4 data-es="Horarios de Apertura" data-en="Opening Hours">Opening Hours</h4>
+                        <p id="info-hours"></p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon-box">
+                            <svg style="width:26px;height:26px;fill:currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <h4 data-es="Teléfono" data-en="Phone">Phone</h4>
+                        <p id="info-phone"></p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon-box">
+                            <svg style="width:26px;height:26px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <h4 data-es="Dirección" data-en="Address">Address</h4>
+                        <p id="info-address"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Contáctanos" data-en="Contact Us">Contact Us</h4>
+                    <p id="footer-address"></p>
+                    <p id="footer-phone"></p>
+                    <div id="social-icons" style="margin-top: 25px; display: flex; gap: 15px;">
+                        </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Horarios de Apertura" data-en="Opening Hours">Opening Hours</h4>
+                    <p id="footer-hours"></p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px; font-size: 14px; color: #6E6662; border-top: 1px solid rgba(255,255,255,0.03); padding-top: 25px; letter-spacing: 0.5px;">
+                © <span id="copyright-year"></span> Jaguar Mexican Restaurant. Powered by <a href="https://menutech.xyz/" target="_blank" style="color: var(--color-primary); font-weight: 600;">Menutech</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const optimizeCloudinaryUrl = (url, options = {}) => {
+            if (!url || typeof url !== 'string' || !url.includes('res.cloudinary.com')) return url;
+            const [baseUrl, hash] = url.split('#');
+            if (!baseUrl.includes('/upload/')) return url;
+            const parts = baseUrl.split('/upload/');
+            let transformations = ['f_auto', 'q_auto'];
+            if (options.width) transformations.push(`w_${options.width}`);
+            if (options.height) transformations.push(`h_${options.height}`);
+            if (options.crop) transformations.push(`c_${options.crop}`);
+            const transformationString = transformations.join(',');
+            const optimizedUrl = `${parts[0]}/upload/${transformationString}/${parts[1]}`;
+            return hash ? `${optimizedUrl}#${hash}` : optimizedUrl;
+        };
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            facebook: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`,
+            whatsapp: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.22 8.22 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.44 0-2.85-.38-4.1-1.11l-.29-.17-3.06.81.82-2.98-.19-.3a8.22 8.22 0 0 1-1.26-4.48c0-4.54 3.7-8.23 8.24-8.23m-3.85 3.09c-.21 0-.45.03-.66.24-.21.21-.81.79-.81 1.94s.84 2.25.96 2.41c.12.16 1.63 2.49 3.96 3.5.55.24 1 .38 1.34.49.56.18 1.07.15 1.48.09.45-.06 1.39-.57 1.58-1.12.2-.55.2-1.02.14-1.12-.06-.1-.21-.16-.45-.27-.24-.12-1.39-.69-1.61-.77-.22-.08-.37-.12-.53.12-.16.24-.61.77-.75.93-.14.16-.27.18-.51.06-.24-.12-.99-.36-1.89-1.16-.7-.62-1.17-1.39-1.31-1.63-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.15.16-.25.24-.42.08-.17.04-.32-.02-.45-.06-.13-.53-1.28-.73-1.75-.19-.48-.39-.41-.53-.42l-.44-.01Z"/></svg>`,
+            twitter: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.06-2.89-.52-4.06-1.39-.73-.54-1.31-1.25-1.73-2.07-.08 1.99-.04 3.98-.05 5.97 0 2.24-.52 4.56-1.99 6.27-1.57 1.88-4.11 2.85-6.55 2.51-2.48-.3-4.74-1.95-5.74-4.25-1.15-2.52-.74-5.73 1.09-7.85 1.5-1.79 3.93-2.69 6.21-2.3v4.22c-1.24-.18-2.58.25-3.37 1.22-.84.97-.93 2.52-.2 3.65.68 1.09 2.05 1.71 3.32 1.45 1.16-.2 2.11-1.21 2.31-2.37.13-.81.07-1.63.08-2.45V.02z"/></svg>`
+        };
+
+        /* Robust Bilingual Dual-Failsafe Model Dictionary */
+        const TRANSLATIONS = {
+            en: {
+                aboutP1: "At Jaguar Mexican Restaurant, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.",
+                aboutP2: "The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.",
+                aboutP3: "Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust.",
+                hours: "Mon: Closed\nTue–Fri: 10:00 AM – 9:00 PM\nSat: 9:00 AM – 4:00 PM\nSun: 9:00 AM – 9:00 PM"
+            },
+            es: {
+                aboutP1: "En Jaguar Mexican Restaurant, nos enorgullecemos de ofrecer a nuestros clientes una cocina mexicana vibrante y auténtica, elaborada con esmero y una rica tradición culinaria. Cada plato que servimos está lleno de sabores audaces y preparado para brindar una experiencia gastronómica memorable. Estamos seguros de que saldrá satisfecho.",
+                aboutP2: "El secreto de nuestro éxito es simple: crear comidas excepcionales utilizando ingredientes frescos y de alta calidad que capturan la verdadera esencia de la cocina mexicana en cada bocado.",
+                aboutP3: "Nuestra misión es ayudarle a saborear los momentos que realmente importan. Disfrute de una excelente comida. Sorbba una bebida refrescante. Y, sobre todo, relájese y siéntase como en casa. Agradecemos sinceramente su continuo apoyo y confianza.",
+                hours: "Lun: Cerrado\nMar–Vie: 10:00 AM – 9:00 PM\nSáb: 9:00 AM – 4:00 PM\nDom: 9:00 AM – 9:00 PM"
+            }
+        };
+
+        let currentLang = 'en';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            
+            // Toggle data attribute elements cleanly
+            document.querySelectorAll('[data-es]').forEach(el => {
+                const localizedValue = el.getAttribute(`data-${lang}`);
+                if (localizedValue) el.textContent = localizedValue;
+            });
+
+            // Deep Paragraph Strategy Translation Hook Injection
+            const source = TRANSLATIONS[lang];
+            const p1 = document.getElementById('about-p1');
+            const p2 = document.getElementById('about-p2');
+            const p3 = document.getElementById('about-p3');
+            if (p1 && source.aboutP1) p1.textContent = source.aboutP1;
+            if (p2 && source.aboutP2) p2.textContent = source.aboutP2;
+            if (p3 && source.aboutP3) p3.textContent = source.aboutP3;
+
+            // Hours Rendering Optimization
+            const hoursEl = document.getElementById('info-hours');
+            const fHours = document.getElementById('footer-hours');
+            if (hoursEl && source.hours) hoursEl.innerHTML = source.hours.replace(/\n/g, '<br>');
+            if (fHours && source.hours) fHours.innerHTML = source.hours.replace(/\n/g, '<br>');
+
+            // Dynamic State Contact Tracking Updates
+            const fPhone = document.getElementById('footer-phone');
+            if (fPhone && window.MENU_TECH_STATE.contact) {
+                fPhone.textContent = `${lang === 'es' ? 'Teléfono: ' : 'Phone: '}${window.MENU_TECH_STATE.contact.phone}`;
+            }
+
+            // Language switcher layout indicator updating
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn && enBtn) {
+                if (lang === 'es') {
+                    esBtn.style.fontWeight = '700'; esBtn.style.color = 'var(--color-primary)';
+                    enBtn.style.fontWeight = '400'; enBtn.style.color = '#999';
+                } else {
+                    enBtn.style.fontWeight = '700'; enBtn.style.color = 'var(--color-primary)';
+                    esBtn.style.fontWeight = '400'; esBtn.style.color = '#999';
+                }
+            }
+        }
+
+        function updateUI(data) {
+            if (!data) return;
+
+            // Prevent state sync drop and capture updates
+            window.MENU_TECH_STATE = data;
+
+            // Integrate dynamic text blocks securely into translation definitions model
+            if (data.paragraphs && data.paragraphs.about) {
+                const segments = data.paragraphs.about.split('\n\n');
+                const langKey = data.lang || 'en';
+                if (segments[0]) TRANSLATIONS[langKey].aboutP1 = segments[0];
+                if (segments[1]) TRANSLATIONS[langKey].aboutP2 = segments[1];
+                if (segments[2]) TRANSLATIONS[langKey].aboutP3 = segments[2];
+            }
+
+            if (data.info && data.info.hours) {
+                TRANSLATIONS[data.lang || 'en'].hours = data.info.hours;
+            }
+
+            if (data.title) {
+                const navBrand = document.getElementById('nav-brand');
+                if (navBrand) navBrand.textContent = data.title;
+            }
+
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 250 });
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizedLogo;
+            }
+
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) addr.innerHTML = `<svg style="width:18px;height:18px;fill:currentColor;vertical-align:middle;margin-right:5px;" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> ${data.heroAddress}`;
+            }
+
+            const sections = {
+                'about-section': data.showAbout !== false,
+                'gallery-section': data.showGallery !== false,
+                'info-section': data.showInfo !== false
+            };
+            Object.keys(sections).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = sections[id] ? '' : 'none';
+            });
+
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${optimizeCloudinaryUrl(data.heroImg, { width: 1200 })}')`;
+            }
+
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 600 });
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 600 });
+            }
+
+            if (data.info) {
+                const phoneEl = document.getElementById('info-phone');
+                const addressEl = document.getElementById('info-address');
+                if (phoneEl) phoneEl.textContent = data.info.phone || '';
+                if (addressEl) addressEl.textContent = data.info.address || '';
+
+                const fAddress = document.getElementById('footer-address');
+                if (fAddress) fAddress.textContent = data.info.address || '';
+            }
+
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank" class="social-link" aria-label="${s.platform}">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <div class="gallery-card">
+                            <img src="${optimizeCloudinaryUrl(img, { width: 600, height: 600, crop: 'fill' })}" class="gallery-img" loading="lazy" width="400" height="400" alt="Authentic Mexican Culinary Specialty">
+                            <div class="gallery-overlay">
+                                <span style="color:white; font-weight:600; font-size:15px; letter-spacing:1px; text-transform:uppercase;">Jaguar Mexican Restaurant</span>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            }
+
+            // Consolidate translation active language view matrix
+            applyLanguage(data.lang || currentLang);
+        }
+
+        window.addEventListener('message', (event) => {
+            if (event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            }
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+
+            // Mobile Navigation Toggle Handling Architecture
+            const navbarToggler = document.getElementById('navbar-toggler');
+            const navMenu = document.getElementById('nav-menu');
+
+            if (navbarToggler && navMenu) {
+                navbarToggler.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                    icons.forEach((icon, index) => {
+                        if (navMenu.classList.contains('active')) {
+                            if (index === 0) icon.style.transform = 'rotate(45deg) translate(6px, 5px)';
+                            if (index === 1) icon.style.opacity = '0';
+                            if (index === 2) icon.style.transform = 'rotate(-45deg) translate(6px, -5px)';
+                        } else {
+                            icon.style.transform = 'none';
+                            icon.style.opacity = '1';
+                        }
+                    });
+                });
+            }
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navMenu) navMenu.classList.remove('active');
+                    const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                    icons.forEach(icon => {
+                        icon.style.transform = 'none';
+                        icon.style.opacity = '1';
+                    });
+                });
+            });
+
+            // Fluid Scroll Header Optimization Effects
+            const navbar = document.querySelector('.navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.style.padding = '12px 0';
+                    navbar.style.boxShadow = 'var(--shadow-md)';
+                    navbar.style.backgroundColor = 'rgba(253, 251, 247, 0.98)';
+                } else {
+                    navbar.style.padding = '20px 0';
+                    navbar.style.boxShadow = 'none';
+                    navbar.style.backgroundColor = 'rgba(253, 251, 247, 0.95)';
+                }
+            });
+
+            // Editor Locate Feature Sync Hook
+            document.body.addEventListener('click', (e) => {
+                let target = e.target;
+                while (target && target !== document.body) {
+                    if (target.id && (
+                        target.id === 'nav-brand' ||
+                        target.id === 'hero-logo' ||
+                        target.id === 'hero-section' ||
+                        target.id === 'hero-address' ||
+                        target.id.startsWith('about-') ||
+                        target.id === 'gallery-container' ||
+                        target.id === 'info-section' ||
+                        target.id.startsWith('info-') ||
+                        target.id.startsWith('footer-') ||
+                        target.id === 'social-icons'
+                    )) {
+                        window.parent.postMessage({ type: 'SCROLL_TO', id: target.id }, '*');
+                        break;
+                    }
+                    target = target.parentElement;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
